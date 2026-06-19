@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/((?!storybook).*)", "destination": "/index.html" }]
+}

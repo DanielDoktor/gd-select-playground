@@ -1,0 +1,43 @@
+/* GoodData Design Tokens — extracted from GD Component Library */
+:root {
+  /* Complementary palette */
+  --gd-palette-complementary-0: #fcfcfd;
+  --gd-palette-complementary-1: #f5f8fa;
+  --gd-palette-complementary-2: #e8eef3;
+  --gd-palette-complementary-3: #dce5ed;
+  --gd-palette-complementary-4: #ccd8e2;
+  --gd-palette-complementary-5: #b0beca;
+  --gd-palette-complementary-6: #94a1ad;
+  --gd-palette-complementary-7: #6d7680;
+  --gd-palette-complementary-8: #464e56;
+  --gd-palette-complementary-9: #303442;
+  --gd-palette-complementary-9-t95: rgba(48, 52, 66, 0.05);
+
+  /* Semantic colors */
+  --gd-palette-error-base: #e54d42;
+  --gd-palette-error-light: #fde8e8;
+  --gd-palette-warning-base: #f0820f;
+  --gd-palette-warning-light: #fef3e2;
+
+  /* Spacing */
+  --spacing-5px: 5px;
+
+  /* Component sizing */
+  --gd-button-M: 32px;
+  --gd-button-S: 27px;
+  --input-width-7: 240px;
+
+  /* Icon sizes */
+  --icon-s: 14px;
+  --icon-m: 18px;
+
+  /* Shadows */
+  --shadow-selectbox-default: 0px 1px 1px 0px var(--gd-palette-complementary-9-t95);
+
+  /* Typography */
+  --font-body: 'Avenir', system-ui, sans-serif;
+  --text-sm: 14px;
+  --text-xs: 12px;
+  --leading-sm: 21px;
+  --leading-xs: 17px;
+}
